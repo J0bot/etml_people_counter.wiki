@@ -22,7 +22,7 @@ est remise à zéro et les valeurs précédentes ne sont pas prises en compte.
 
 ### Fonctionnement
 
-Pour bien comprendre comment le code marche, il est préférable d'aller [lire les
+Pour (essayer de) comprendre comment le code marche, il est préférable d'aller [lire les
 commentaires](https://github.com/J0bot/etml_people_counter/blob/main/main_stuff/src/main.cpp#L142) dans celui-ci. Attention: le code a été écrit hâtivement et certains
 [`if`](https://github.com/J0bot/etml_people_counter/blob/main/main_stuff/src/main.cpp#L188)s
 ne sont jamais atteints.
