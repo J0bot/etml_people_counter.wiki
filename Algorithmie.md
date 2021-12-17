@@ -25,7 +25,7 @@ est remise à zéro et les valeurs précédentes ne sont pas prises en compte.
 Pour (essayer de) comprendre comment le code marche, il est préférable d'aller [lire les
 commentaires](https://github.com/J0bot/etml_people_counter/blob/main/main_stuff/src/main.cpp#L142) dans celui-ci. Attention: le code a été écrit hâtivement et certains
 [`if`](https://github.com/J0bot/etml_people_counter/blob/main/main_stuff/src/main.cpp#L188)s
-ne sont jamais atteints.
+ne sont jamais atteints. ;)
 
 Certains checks que le code entreprend:
 
@@ -35,17 +35,3 @@ Certains checks que le code entreprend:
    considéré comme invalide est on recommence depuis le début.
 3. Pour savoir si c'est une entrée ou une sortie, on compare la 3eme case du tableau:
    si c'est un `L`, c'est une entrée. `R`, c'est une sortie. Sinon, c'est invalide.
-
-<!--
-Le programme reçoit une nouvelle valeur:
-
-* Si l'index du tableau est zéro et que la valeur reçue n'est pas `LR`, l'ajouter
-  au tableau et quitte.
-* Si la valeur est la même que la valeur précédemment entrée dans le tableau, quitte.
-* Si la valeur est `LR` et que nous sommes à la dernière case du tableau, quelqu'un
-  est rentré ou sorti:
-  * Si la 3eme case du tableau contient `L`, c'est une entrée, si c'est `R`, c'est une
-    sortie. sinon, ce n'est aucun des deux, et le résultat n'est pas pris en compte.
-    dans les deux cas, on recommence à remplire le tableau depuis le début.
--->
-
