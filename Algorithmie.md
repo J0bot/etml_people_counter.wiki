@@ -24,7 +24,7 @@ est remise à zéro et les valeurs précédentes ne sont pas prises en compte.
 
 Pour bien comprendre comment le code marche, il est préférable d'aller lire les
 commentaires dans celui-ci. Attention: le code a été écrit hâtivement et certains
-(`if`)[https://github.com/J0bot/etml_people_counter/blob/main/main_stuff/src/main.cpp#L188]s
+[`if`](https://github.com/J0bot/etml_people_counter/blob/main/main_stuff/src/main.cpp#L188)s
 ne sont jamais atteints.
 
 Certains checks que le code entreprend:
