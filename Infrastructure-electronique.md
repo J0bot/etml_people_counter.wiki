@@ -58,3 +58,8 @@ Vue assemblé :
 <img src="https://user-images.githubusercontent.com/65437977/146527050-e22fe51c-f508-47b2-89d3-8a4ff5122e9e.png" alt="drawing" height="300"/>
 
 Le velcro tient la batterie qui alimente l'arduino
+
+## À quoi ça doit ressembler 
+
+<img src="https://user-images.githubusercontent.com/65437977/146527915-82815835-ba9b-4855-962d-b63e5adf95b8.png" alt="drawing" height="400"/>
+
