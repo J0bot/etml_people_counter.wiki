@@ -21,4 +21,4 @@ Le projet utilise la librarie [WiFiNINA](https://www.arduino.cc/en/Reference/WiF
 
 L'Arduino MKR wifi 1010 a une carte wifi intégrée, c'est ce qui rend ce projet facile
 
-https://github.com/J0bot/etml_people_counter/blob/20336b40924f397abc87f5c75a675e9da0c9329a/main_stuff/src/main.cpp#L273-L279
+[Partie du code qui va faire la connection au wifi](https://github.com/J0bot/etml_people_counter/blob/20336b40924f397abc87f5c75a675e9da0c9329a/main_stuff/src/main.cpp#L273-L279)
