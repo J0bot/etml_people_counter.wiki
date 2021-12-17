@@ -12,7 +12,7 @@ L  : Le laser de gauche n'est pas bloqué
 R  : Le laser de droite n'est pas bloqué
 0  : Les deux lasers sont bloqués
 ```
-`LR`, `L` et `R` sont des macros.
+`LR`, `L` et `R` sont des [macros](https://github.com/J0bot/etml_people_counter/blob/main/main_stuff/src/main.cpp#L36-L38).
 
 À chaque exécution de la fonction, le programme compare la valeur reçue et la
 stocke dans un tableau `states[]` de 4 cases si elle rempli certains critères.
