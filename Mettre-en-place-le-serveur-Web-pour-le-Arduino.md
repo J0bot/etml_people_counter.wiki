@@ -1,6 +1,5 @@
-adresse ip du serveur : 172.20.110.96
+Adresse ip du serveur : 172.20.110.96
 * c'est l'adresse ip que l'arduino essaiera de contacter
-
 
 Ouvrir la session
 
