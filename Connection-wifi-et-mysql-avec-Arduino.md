@@ -22,7 +22,7 @@ Le projet utilise la librairie [WiFiNINA](https://www.arduino.cc/en/Reference/Wi
 L'Arduino MKR wifi 1010 a une carte wifi intégrée, c'est ce qui rend ce projet facile
 
 
-Cette partie du code ([ref](https://github.com/J0bot/etml_people_counter/blob/20336b40924f397abc87f5c75a675e9da0c9329a/main_stuff/src/main.cpp#L273-L279)) va gérer la connexion au wifi
+Cette partie du code ([ref](https://github.com/J0bot/etml_people_counter/blob/20336b40924f397abc87f5c75a675e9da0c9329a/main_stuff/src/main.cpp#L273-L279)) va gérer la connexion au wifi :
 ```cpp
 // Ici on va essayer de se connecter au wifi
   while ( status != WL_CONNECTED) {
@@ -45,7 +45,7 @@ Le projet utilise la librairie [MySQL Connector Arduino](https://platformio.org/
 
 On va se connecter au serveur grâce au wifi qui a été setup juste avant
 
-Cette partie du code va gérer la connection à la db :
+Cette partie du code ([ref](https://github.com/J0bot/etml_people_counter/blob/20336b40924f397abc87f5c75a675e9da0c9329a/main_stuff/src/main.cpp#L281-L326)) va gérer la connection à la db :
 
 ```cpp
 
